@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>브랜드콘 선물이 도착했어요!</title>
+
+  <meta property="og:title" content="브랜드콘 선물이 도착했어요!" />
+  <meta property="og:description" content="GS25 모바일 금액권 5,000원 · 기한 내 수락 필요" />
+  <meta property="og:image" content="https://Imzzzzz38-beep.github.io/GS25-gift/IMG_0416.png" />
+  <meta property="og:type" content="website" />
+
+  <style>
+    :root {
+      --bg: #f4f6f8;
+      --card: #ffffff;
+      --text: #191f28;
+      --muted: #6b7684;
+      --blue: #0057b8;
+      --btn: #1b64da;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .wrap {
+      width: 100%;
+      max-width: 420px;
+      background: var(--card);
+      border-radius: 24px;
+      padding: 24px;
+      box-shadow: 0 12px 32px rgba(25, 31, 40, 0.08);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--blue);
+      background: #e8f1fc;
+      padding: 6px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 { font-size: 21px; line-height: 1.35; margin-bottom: 6px; }
+    .sub { font-size: 14px; color: var(--muted); margin-bottom: 18px; }
+    .coupon-box {
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid #e5e8eb;
+      margin-bottom: 18px;
+      background: #0d47a1;
+    }
+    .coupon-box img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .meta {
+      background: #f9fafb;
+      border-radius: 14px;
+      padding: 14px 16px;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+    .meta div { display: flex; justify-content: space-between; padding: 5px 0; }
+    .meta span:first-child { color: var(--muted); }
+    .meta span:last-child { font-weight: 600; }
+    .btn {
+      width: 100%;
+      border: 0;
+      border-radius: 14px;
+      padding: 15px;
+      font-size: 16px;
+      font-weight: 700;
+      color: #fff;
+      background: var(--btn);
+      cursor: pointer;
+    }
+    .btn:active { transform: scale(0.99); }
+    .modal-backdrop {
+      position: fixed; inset: 0;
+      background: rgba(0,0,0,0.45);
+      display: none; align-items: center; justify-content: center;
+      padding: 20px;
+    }
+    .modal-backdrop.show { display: flex; }
+    .modal {
+      width: 100%; max-width: 340px;
+      background: #fff; border-radius: 20px; padding: 22px; text-align: center;
+    }
+    .modal h2 { font-size: 18px; margin-bottom: 8px; }
+    .modal p { font-size: 14px; color: var(--muted); margin-bottom: 16px; line-height: 1.5; }
+    .modal button {
+      width: 100%; border: 0; border-radius: 12px; padding: 12px;
+      font-size: 15px; font-weight: 700; background: var(--text); color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="badge">GS25 브랜드콘</div>
+    <h1>선물이 도착했어요</h1>
+    <p class="sub">기한 안에 수락하지 않으면 자동으로 취소돼요.</p>
+
+    <div class="coupon-box">
+      <img src="./IMG_0416.png" alt="GS25 모바일 금액권 5,000원" />
+    </div>
+
+    <div class="meta">
+      <div><span>교환처</span><span>GS25</span></div>
+      <div><span>상품명</span><span>모바일 금액권 5,000원</span></div>
+      <div><span>수락 기한</span><span>2027.12.22 11:00</span></div>
+    </div>
+
+    <button class="btn" id="claimBtn" type="button">선물 받기</button>
+  </main>
+
+  <div class="modal-backdrop" id="modal">
+    <div class="modal">
+      <h2>이벤트 안내</h2>
+      <p>이 페이지는 테스트/장난용으로 제작된 화면입니다.</p>
+      <button type="button" id="closeBtn">확인</button>
+    </div>
+  </div>
+
+  <script>
+    const modal = document.getElementById('modal');
+    document.getElementById('claimBtn').addEventListener('click', () => modal.classList.add('show'));
+    document.getElementById('closeBtn').addEventListener('click', () => modal.classList.remove('show'));
+  </script>
+</body>
+</html>
